@@ -1,4 +1,4 @@
-# Hello, I'm Rasheedah 
+# Hello, I'm Vera 
 <a href="https://www.linkedin.com/in/rasheedahlandrum/" target="_blank">LinkedIn Profile</a>
 
 
